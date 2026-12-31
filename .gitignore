@@ -20,3 +20,7 @@ venv/
 # OS Files
 .DS_Store
 Thumbs.db
+
+# Raw Datasets (large local CSVs — keep data/raw/README.md tracked)
+data/raw/*
+!data/raw/README.md
